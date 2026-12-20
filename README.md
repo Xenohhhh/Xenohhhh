@@ -28,21 +28,6 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 - Learning Generative AI and DevOps.
 
 
-## Open Source Contributions
-
-<!-- CONTRIBUTIONS:START -->
-
-![Open Source Contributions](./assets/contributions.svg)
-
-**Pull requests:** [f3-nation #2205](https://github.com/F3-Nation/f3-nation/pull/2205) · [summary_report-plugin #112](https://github.com/jenkinsci/summary_report-plugin/pull/112) · [openstreetmap-website #7727](https://github.com/openstreetmap/openstreetmap-website/pull/7727) · [gridwise-energy-monitor #2](https://github.com/Loki-7865/gridwise-energy-monitor/pull/2)
-
-<!-- CONTRIBUTIONS:END -->
-
-[View all my merged contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AXenohhhh+-user%3AXenohhhh)
-
-
----
-
 
 ## Tech Stack
 
