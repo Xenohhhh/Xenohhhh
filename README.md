@@ -102,13 +102,7 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 </div>
 
 
-## Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Xenohhhh&theme=github-compact&hide_border=true&color=E8A0BF&line=E8A0BF&point=FFFFFF" width="100%" alt="GitHub Contribution Graph"/>
-
-</div>
 
 
 ---
