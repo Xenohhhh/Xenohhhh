@@ -31,6 +31,14 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 ## Open Source Contributions
 
 <!-- CONTRIBUTIONS:START -->
+**Merged external PRs: 4**
+
+| Repository | Pull Request | Merged |
+|---|---|---|
+| [F3-Nation/f3-nation](https://github.com/F3-Nation/f3-nation) | [fix(api): reject future annual review dates](https://github.com/F3-Nation/f3-nation/pull/2205) | 2026-12-20 |
+| [jenkinsci/summary_report-plugin](https://github.com/jenkinsci/summary_report-plugin) | [Support table headers without enabling sorting](https://github.com/jenkinsci/summary_report-plugin/pull/112) | 2026-12-18 |
+| [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) | [Use descriptive link text in the signup confirmation email](https://github.com/openstreetmap/openstreetmap-website/pull/7727) | 2026-12-15 |
+| [Loki-7865/gridwise-energy-monitor](https://github.com/Loki-7865/gridwise-energy-monitor) | [fix(frontend): resolve chart rendering and session energy initialization issues](https://github.com/Loki-7865/gridwise-energy-monitor/pull/2) | 2026-11-19 |
 <!-- CONTRIBUTIONS:END -->
 
 [View all my merged contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AXenohhhh+-user%3AXenohhhh)
