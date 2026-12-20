@@ -64,9 +64,10 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Xenohhhh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF"/>
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Xenohhhh&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Xenohhhh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xenohhhh&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9" alt="Most Used Languages"/>
 
 <br/>
 
