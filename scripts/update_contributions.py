@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
+from datetime import datetime
 
 USERNAME = "Xenohhhh"
 TOKEN = os.environ["GITHUB_TOKEN"]
@@ -60,7 +61,9 @@ for pr in pull_requests[:5]:
     title = title.replace("\n", " ")
     title = title.replace("[", r"\[").replace("]", r"\]")
     title = title.replace("<", "&lt;").replace(">", "&gt;")
-    merged = pr["pull_request"]["merged_at"][:10]
+    merged = datetime.fromisoformat(
+    pr["pull_request"]["merged_at"].replace("Z", "+00:00")
+).strftime("%d %b %Y").replace(" ", "&nbsp;")
 
     lines.append(
         f"| [{repo}](https://github.com/{repo}) "
