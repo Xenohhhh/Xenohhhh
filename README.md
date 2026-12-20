@@ -93,9 +93,15 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 
 </div>
 
+---
 
+## Contribution Activity
 
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/Xenohhhh/Xenohhhh/output/sakura-snake.svg" width="100%" alt="Sakura contribution snake"/>
+
+</div>
 
 ---
 
