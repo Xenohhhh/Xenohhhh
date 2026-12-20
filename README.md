@@ -46,22 +46,6 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 
 ---
 
-## Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Xenohhhh/BitT">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=Xenohhhh&repo=BitT&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="BitT"/>
-</a>
-<a href="https://github.com/Xenohhhh/MERN_API-monitoring">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=Xenohhhh&repo=MERN_API-monitoring&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="MERN API Monitoring"/>
-</a>
-
-</div>
-
----
-
-
 
 ## Tech Stack
 
