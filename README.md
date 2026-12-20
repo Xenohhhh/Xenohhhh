@@ -60,20 +60,20 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 ---
 
 
+
 ## GitHub Statistics
 
 <div align="center">
 
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Xenohhhh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xenohhhh&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9" alt="Most Used Languages"/>
+<img width="35%" src="https://github-readme-stats.vercel.app/api?username=Xenohhhh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="GitHub Statistics"/>
+<img width="35%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xenohhhh&layout=compact&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9" alt="Most Used Languages"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Xenohhhh&hide_border=true&background=0D1117&ring=E8A0BF&fire=E8A0BF&currStreakLabel=E8A0BF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E"/>
+<img width="40%" src="https://streak-stats.demolab.com/?user=Xenohhhh&hide_border=true&background=0D1117&ring=E8A0BF&fire=E8A0BF&currStreakLabel=E8A0BF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
 
 </div>
+
 
 ---
 
@@ -81,7 +81,7 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Xenohhhh/Xenohhhh/output/sakura-snake.svg" width="100%" alt="Sakura contribution snake"/>
+<img src="https://raw.githubusercontent.com/Xenohhhh/Xenohhhh/output/sakura-snake.svg" width="75%" alt="Sakura contribution snake"/>
 
 </div>
 
