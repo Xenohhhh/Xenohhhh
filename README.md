@@ -46,46 +46,38 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 
 ---
 
-## Tech Stack
+## Featured Projects
 
-**Languages**
+<div align="center">
 
-![Languages](https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark)
+<a href="https://github.com/Xenohhhh/BitT">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=Xenohhhh&repo=BitT&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="BitT"/>
+</a>
+<a href="https://github.com/Xenohhhh/MERN_API-monitoring">
+  <img width="49%" src="https://github-readme-stats.shion.dev/api/pin/?username=Xenohhhh&repo=MERN_API-monitoring&hide_border=true&bg_color=0D1117&title_color=E8A0BF&text_color=C9D1D9&icon_color=E8A0BF" alt="MERN API Monitoring"/>
+</a>
 
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=react,html,css,vite&theme=dark)
-
-**Backend**
-
-![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql&theme=dark)
-
-![REST APIs](https://img.shields.io/badge/REST_APIs-1C1F2B?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-1C1F2B?style=flat-square&logo=jsonwebtokens&logoColor=E8A0BF)
-
-**Databases & Caching**
-
-![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark)
-
-**DevOps & Developer Tools**
-
-![Tools](https://skillicons.dev/icons?i=docker,git,github,postman,vercel&theme=dark)
-
-**Testing**
-
-![Testing](https://skillicons.dev/icons?i=vitest&theme=dark)
-
-![Unit Testing](https://img.shields.io/badge/Unit_Testing-1C1F2B?style=flat-square)
-![Regression Testing](https://img.shields.io/badge/Regression_Testing-1C1F2B?style=flat-square)
-
-**Data Science & Machine Learning**
-
-![NumPy](https://img.shields.io/badge/NumPy-1C1F2B?style=for-the-badge&logo=numpy&logoColor=E8A0BF)
-![Pandas](https://img.shields.io/badge/Pandas-1C1F2B?style=for-the-badge&logo=pandas&logoColor=E8A0BF)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-1C1F2B?style=for-the-badge&logo=scikitlearn&logoColor=E8A0BF)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1C1F2B?style=for-the-badge&logo=python&logoColor=E8A0BF)
+</div>
 
 ---
+
+
+
+## Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | ![Languages](https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark) |
+| Frontend | ![Frontend](https://skillicons.dev/icons?i=react,html,css,vite&theme=dark) |
+| Backend | ![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark) |
+| Databases & Caching | ![Databases](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis&theme=dark) |
+| DevOps & Tools | ![Tools](https://skillicons.dev/icons?i=docker,git,github,postman,vercel&theme=dark) |
+| Testing | ![Testing](https://skillicons.dev/icons?i=vitest&theme=dark) |
+| API & Authentication | ![REST](https://img.shields.io/badge/REST_APIs-1C1F2B?style=for-the-badge) ![JWT](https://img.shields.io/badge/JWT-1C1F2B?style=for-the-badge&logo=jsonwebtokens&logoColor=E8A0BF) |
+| Data Science & ML | ![NumPy](https://img.shields.io/badge/NumPy-1C1F2B?style=flat-square&logo=numpy&logoColor=E8A0BF) ![Pandas](https://img.shields.io/badge/Pandas-1C1F2B?style=flat-square&logo=pandas&logoColor=E8A0BF) ![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-1C1F2B?style=flat-square&logo=scikitlearn&logoColor=E8A0BF) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1C1F2B?style=flat-square&logo=python&logoColor=E8A0BF) |
+
+---
+
 
 ## GitHub Statistics
 
