@@ -76,8 +76,6 @@ I'm Satvik. I build full-stack applications, with a growing interest in backend 
 
 <i>Always curious. Always learning.</i>
 
-<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Xenohhhh&color=E8A0BF&style=flat-square&label=Profile+Views"/>
 
 </div>
